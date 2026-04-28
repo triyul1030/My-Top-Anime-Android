@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MyTopAnime</string>
+    <string name="anime_name">Nama Anime</string>
+    <string name="anime_info">Informasi Anime</string>
+    <string name="name_text">Nama: </string>
+    <string name="my_name">Tri Yulianto</string>
+    <string name="email_text">Email : </string>
+    <string name="my_email">ytri1_impossible1@student.uns.ac.id</string>
+    <string name="splash_screen">Saya Bukan Wibu</string>
+</resources>
